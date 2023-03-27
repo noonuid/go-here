@@ -1,3 +1,3 @@
 module github.com/noonuid/go-here
 
-go 1.17
+go 1.20
